@@ -24,3 +24,22 @@ A high-throughput Python simulator for the **Hilbert's Paradox of the Grand Hote
 1. Clone this repository and install the required dependency:
    ```bash
    pip install -r requirements.txt
+   ```
+2. Run the interactive CLI simulator:
+   ```bash
+   python Hilbert_Hotel.py
+   ```
+
+## CLI Commands
+- `A <channels> <guests>` — Add guest batches (e.g., `A 5 100` or `A 5 1,2,3,4,5`)
+- `AR <room_no>` — Manually add a specific room number (e.g., `AR 123`)
+- `SE <room_no>` — Search guest info by room number
+- `D <room_no>` — Delete a room and rebalance its AVL bucket
+- `SO` — Sort all rooms with Merge Sort and export to `sorted_rooms.csv`
+- `W` — Export current hash table records to `rooms.csv`
+- `AM` — Display total allocated rooms
+- `H` — Show all commands
+- `END` — Exit the program
+
+---
+*Note: Developed as a collaborative team project for Object Oriented Data Structures (01076109 / 01076110) at King Mongkut's Institute of Technology Ladkrabang (KMITL).*
